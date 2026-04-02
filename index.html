@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Editor Portfolio | Cinematic Visions</title>
+    <meta name="description"
+        content="Portfolio of a professional video editor specializing in cinematic storytelling, commercials, and music videos.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <nav>
+        <div class="logo">PRIME.<span>VISUALS </span></div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="cta-btn">Hire Me</button>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="video-overlay"></div>
+        <div class="hero-content">
+            <h2 class="subtitle">Crafting Visual Masterpieces</h2>
+            <h1 class="title">I Bring Your <br> <span class="glow-text">Stories</span> to Life.</h1>
+            <p class="description">Professional Video Editor, Colorist & VFX Artist delivering premium cinematic
+                experiences.</p>
+            <div class="hero-buttons">
+                <a href="#work" class="btn-primary">View Showreel <span class="icon">▶</span></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span></span>
+        </div>
+    </header>
+
+    <section id="work" class="portfolio-section">
+        <h2 class="section-title">Selected Works</h2>
+        <div class="portfolio-grid">
+
+            <div class="portfolio-item" data-vimeo-id="1179576299">
+                <div class="item-image">
+                    <img src="assets/linked.jpg" alt="LinkedIn">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <h3>LinkedIn</h3>
+                    <p> Editing & Color Grading & Infographics</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-vimeo-id="1179576085">
+                <div class="item-image">
+                    <img src="assets/Phone.png" alt="Nature Documentary">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <h3>Simple Motion Graphics</h3>
+                    <p>Motion Graphics • Lead Editor & Captions</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-vimeo-id="1179576225">
+                <div class="item-image">
+                    <img src="assets/edike.jpg" alt="Car Commercial">
+                    <div class="play-overlay">
+                        <div class="play-btn">▶</div>
+                    </div>
+                </div>
+                <div class="item-info">
+                    <h3>Edike</h3>
+                    <p>Commercial • Sponsorship & Video Editing</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h2 class="section-title">The Mind Behind The Cuts</h2>
+                <p>With over 4 years of experience, I specialize in transforming raw footage into compelling visual
+                    stories through motion graphics, typography, and precise video editing. I focus on creating content
+                    where every frame feels intentional, engaging, and visually refined.
+
+                    Alongside my creative work, I’m also a full-stack developer, bringing a strong technical foundation
+                    that enhances my approach to digital content and storytelling.
+
+                    My toolkit and workflow ensure each project is not only beautifully crafted but also built with
+                    purpose and precision.</p>
+                <div class="skills">
+                    <span class="skill-tag">Premiere Pro</span>
+                    <span class="skill-tag">DaVinci Resolve</span>
+                    <span class="skill-tag">After Effects</span>
+                    <span class="skill-tag">Capcut</span>
+                    <span class="skill-tag">Avid Media Composer</span>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat">
+                    <h4>50+</h4>
+                    <p>Projects</p>
+                </div>
+                <div class="stat">
+                    <h4>4+</h4>
+                    <p>Years Exp</p>
+                </div>
+                <div class="stat">
+                    <h4>12</h4>
+                    <p>Awards</p>
+                </div>
+                <div class="stat">
+                    <h4>1B+</h4>
+                    <p>Views Driven</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="glow-bg"></div>
+        <h2 class="section-title">Let's Create Together</h2>
+        <p class="contact-desc">Ready to start your next cinematic journey? Drop me a message.</p>
+        <form class="contact-form" onsubmit="event.preventDefault();">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <textarea id="message" rows="5" placeholder="Project Details..." required></textarea>
+            </div>
+            <button class="btn-primary form-submit">Send Message <span class="glow"></span></button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">PRIME.<span>VISUALS</span></div>
+            <p>&copy; 2026 PRIME.VISUALS. All rights reserved.</p>
+            <div class="socials">
+                <a href="#">Vimeo</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="video-modal">
+        <div class="modal-close" id="modal-close">&times;</div>
+        <div class="modal-content">
+            <div class="video-wrapper">
+                <!-- Vimeo iframe will be injected here via JS -->
+                <iframe id="vimeo-player" src="" frameborder="0" allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
